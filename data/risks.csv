@@ -1,0 +1,19 @@
+country,factor,score_1_to_5
+Vietnam,Political Stability,3.2
+Vietnam,Economic Risk,2.8
+Vietnam,Regulatory Environment,3.1
+Vietnam,Currency Risk,3.5
+Vietnam,Competition Intensity,4.1
+Vietnam,Market Access,2.9
+Thailand,Political Stability,2.9
+Thailand,Economic Risk,3.2
+Thailand,Regulatory Environment,3.8
+Thailand,Currency Risk,3.1
+Thailand,Competition Intensity,4.3
+Thailand,Market Access,3.4
+Indonesia,Political Stability,3.1
+Indonesia,Economic Risk,3.0
+Indonesia,Regulatory Environment,2.7
+Indonesia,Currency Risk,3.8
+Indonesia,Competition Intensity,4.5
+Indonesia,Market Access,2.8
